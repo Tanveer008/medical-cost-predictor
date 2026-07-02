@@ -19,39 +19,11 @@ An end-to-end statistical inference and predictive modeling pipeline designed to
 
 📈 Executive Summary \& Key Results
 
-\* \*\*Statistical Inference Output:\*\* Successfully rejected the null hypothesis for lifestyle choice impact ($p = 5.89 \\times 10^{-103}$) and geographic regional bias ($p = 0.0309$), confirming that smoking status and location introduce mathematically proven variances to premium charges.
+Statistical Inference Output:Successfully rejected the null hypothesis for lifestyle choice impact ($p = 5.89 \\times 10^{-103}$) and geographic regional bias ($p = 0.0309$), confirming that smoking status and location introduce mathematically proven variances to premium charges.
 
-\* \*\*Model Predictive Strength:\*\* Achieved an \*\*R-squared ($R^2$) Score of 0.7836\*\*, meaning this baseline regression setup accounts for over \*\*78.36%\*\* of the global variance in healthcare pricing.
+Model Predictive Strength: Achieved an R-squared  Score of 0.7836, meaning this baseline regression setup accounts for over 78.36 of the global variance in healthcare pricing.
 
-\* \*\*Global Error Threshold:\*\* Maintained a Root Mean Squared Error (RMSE) baseline of \*\*$5,796.28\*\*.
-
-
-
-\---
-
-
-
-\## 📊 Comprehensive Statistical Foundations
-
-
-
-\### 1. Two-Sample Independent t-test (Lifestyle Analysis)
-
-\* \*\*Objective:\*\* Determine if smokers face a statistically disparate tier of insurance costs compared to non-smokers.
-
-\* \*\*Results:\*\* $t\\text{-statistic} = 32.7519$, $p\\text{-value} = 5.8894 \\times 10^{-103}$
-
-\* \*\*Inference:\*\* The near-zero p-value forces the rejection of the null hypothesis ($H\_0$). Smoking habits introduce an extreme, isolated structural shift to pricing distributions.
-
-
-
-\### 2. One-Way ANOVA (Geographic Analysis)
-
-\* \*\*Objective:\*\* Determine if geographic location clusters (`region`) introduce continuous price variations.
-
-\* \*\*Results:\*\* $F\\text{-statistic} = 2.9696$, $p\\text{-value} = 0.0309$
-
-\* \*\*Inference:\*\* Rejected the null hypothesis at the $\\alpha = 0.05$ threshold. Regional location acts as a statistically significant component in corporate premium scaling models.
+Global Error Threshold: Maintained a Root Mean Squared Error (RMSE) baseline of 5,796.
 
 
 
@@ -59,19 +31,47 @@ An end-to-end statistical inference and predictive modeling pipeline designed to
 
 
 
-\## 🛠️ Model Performance \& Feature Impact Matrix
+📊 Comprehensive Statistical Foundations
 
 
 
-\### Regression Metrics
+1. Two-Sample Independent t-test (Lifestyle Analysis)
 
-\* \*\*R-squared ($R^2$):\*\* 0.7836
+Objective: Determine if smokers face a statistically disparate tier of insurance costs compared to non-smokers.
 
-\* \*\*Root Mean Squared Error (RMSE):\*\* $5,796.28
+Results:t {-statistic} = 32.7519$, p {-value} = 5.8894  10^{-103}$
+
+Inference: The near-zero p-value forces the rejection of the null hypothesis ($H\_0$). Smoking habits introduce an extreme, isolated structural shift to pricing distributions.
 
 
 
-\### Feature Impact Weights Table
+2. One-Way ANOVA (Geographic Analysis)
+
+Objective: Determine if geographic location clusters (`region`) introduce continuous price variations.
+
+Results: F {-statistic} = 2.9696$, $p\\text{-value} = 0.0309$
+
+Inference: Rejected the null hypothesis at the $\\alpha = 0.05$ threshold. Regional location acts as a statistically significant component in corporate premium scaling models.
+
+
+
+\---
+
+
+
+🛠️ Model Performance \& Feature Impact Matrix
+
+
+
+ Regression Metrics
+
+R-squared : 0.7836
+
+Root Mean Squared Error (RMSE): $5,796.28
+
+
+
+ Feature Impact Weights Table
 
 The coefficient weights below outline the exact dollar-amount shift in annual charges corresponding to a single-unit change in each variable:
 
