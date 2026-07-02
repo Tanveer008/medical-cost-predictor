@@ -1,4 +1,4 @@
-\# 📊 Medical Cost Analytics \& Predictive Modeling Pipeline
+ 📊 Medical Cost Analytics \& Predictive Modeling Pipeline
 
 
 
@@ -17,8 +17,7 @@ An end-to-end statistical inference and predictive modeling pipeline designed to
 \---
 
 
-
-\## 📈 Executive Summary \& Key Results
+📈 Executive Summary \& Key Results
 
 \* \*\*Statistical Inference Output:\*\* Successfully rejected the null hypothesis for lifestyle choice impact ($p = 5.89 \\times 10^{-103}$) and geographic regional bias ($p = 0.0309$), confirming that smoking status and location introduce mathematically proven variances to premium charges.
 
